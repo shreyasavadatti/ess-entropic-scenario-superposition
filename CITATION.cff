@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "ESS: Entropic Scenario Superposition for resilient power-grid cost optimization"
+abstract: >-
+  ESS prices critical lost load at a fixed physical value and introduces a single
+  free-energy temperature as the risk dial, so sweeping one scalar sweeps the whole
+  cost-resilience frontier without rewriting the objective. The planning problem is
+  expressed as native degree-3 and degree-5 polynomials targeting QCi Dirac-3,
+  which removes the 252,720 degree-reduction auxiliary qubits a QUBO form would
+  need. On an IEEE 33-bus feeder with four microgrids and 360 scenarios the dial is
+  validated against exhaustive enumeration of all 1,296 portfolios. Two negative
+  results are reported: the scenario-expanded model exceeds the device variable cap
+  and cannot be submitted, and the hardware-feasible compiled model, while fitting
+  the exact objective to 1.37 percent, does not recover the exact optimum.
+authors:
+  - family-names: Savadatti
+    given-names: Shreya
+    affiliation: Carnegie Mellon University
+version: "1.0.0"
+date-released: "2026-11-15"
+license: MIT
+keywords:
+  - quantum optimization
+  - power systems
+  - grid resilience
+  - microgrids
+  - polynomial optimization
+  - QAOA
+  - Dirac-3
+  - stochastic programming

@@ -1,0 +1,54 @@
+{
+  "temperature": 12.0,
+  "max_evals": 26,
+  "evaluations_used": 26,
+  "wall_seconds": 145.56244230270386,
+  "fallback_energy": -320998.4960309295,
+  "fallback_design": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "exact_optimum_design": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "fallback_matches_exact": false,
+  "official_metrics": {
+    "upgrade_cost_usd": 0.0,
+    "max_unserved_frac_pct": 15.661331121840643,
+    "exp_crit_bus_hours": 53.77666666666661,
+    "worst_crit_buses_out": 3.0,
+    "exp_fuel_cost_per_h": 13.161987972900977,
+    "exp_unserved_mwh": 0.0859892866262528,
+    "exp_crit_unserved_mwh": 0.07976025770736773
+  },
+  "note": "The recourse is convex once purchases are fixed and is solved exactly; choosing the portfolio is nonconvex and this local search stalls. The gap is reported, not hidden."
+}

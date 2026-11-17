@@ -1,0 +1,51 @@
+{
+  "seed": 7,
+  "realizations_per_contingency": 10,
+  "n_scenarios": 360,
+  "n_microgrids": 4,
+  "n_ties": 3,
+  "tie_capacity_mw": 0.4,
+  "critical_buses": [
+    18,
+    22,
+    33
+  ],
+  "microgrids": [
+    {
+      "name": "MG1",
+      "base_load_mw": 0.43,
+      "gen_pmax_mw": 0.3655,
+      "cost_linear": 5.750572799628002,
+      "cost_quadratic": 0.27533131223269813,
+      "cost_cubic": 0.03192468484882697,
+      "has_critical": false
+    },
+    {
+      "name": "MG2",
+      "base_load_mw": 0.565,
+      "gen_pmax_mw": 0.48024999999999995,
+      "cost_linear": 3.351243139943551,
+      "cost_quadratic": 0.13203990837869412,
+      "cost_cubic": 0.03544792403426543,
+      "has_critical": false
+    },
+    {
+      "name": "MG3",
+      "base_load_mw": 0.51,
+      "gen_pmax_mw": 0.4335,
+      "cost_linear": 2.0315918273934486,
+      "cost_quadratic": 0.25709482041186393,
+      "cost_cubic": 0.032694499435073666,
+      "has_critical": true
+    },
+    {
+      "name": "MG4",
+      "base_load_mw": 2.21,
+      "gen_pmax_mw": 1.8784999999999998,
+      "cost_linear": 4.807609717062324,
+      "cost_quadratic": 0.13272778243663524,
+      "cost_cubic": 0.014023322035627839,
+      "has_critical": true
+    }
+  ]
+}

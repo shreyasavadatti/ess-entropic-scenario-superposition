@@ -1,0 +1,74 @@
+{
+  "temperature": 12.0,
+  "n_vars": 8,
+  "levels": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2
+  ],
+  "n_terms": 36,
+  "max_degree": 3,
+  "dynamic_range": 173.33421041853444,
+  "dynamic_range_limit": 200.0,
+  "fit_max_rel_err_pct": 1.3730731248932755,
+  "fit_rms_rel_err_pct": 0.5363329291788664,
+  "hardware_limit_checks": {
+    "max_degree": 3,
+    "variable_cap_at_this_degree": 135,
+    "n_vars": 8,
+    "vars_ok": true,
+    "dynamic_range": 173.33421041853444,
+    "dynamic_range_ok": true,
+    "levels_ok": true,
+    "HARDWARE_FEASIBLE": true
+  },
+  "polynomial_argmin_design": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "exact_optimum_design": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "polynomial_argmin_matches_exact": false,
+  "device_caps_dirac3_user_guide_v0_0_4": {
+    "degree_1": 949,
+    "degree_2": 949,
+    "degree_3": 135,
+    "degree_4": 39,
+    "degree_5": 19
+  }
+}

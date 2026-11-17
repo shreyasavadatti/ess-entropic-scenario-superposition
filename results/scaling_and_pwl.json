@@ -1,0 +1,77 @@
+{
+  "scaling_rows": [
+    {
+      "microgrids": 4.0,
+      "design_space": 1296.0,
+      "exhaustive_evals": 466560.0,
+      "exhaustive_seconds": 4.014303874969483,
+      "per_eval_s": 8.604046371248034e-06,
+      "model_vars": 1812.0,
+      "model_terms": 13704.0,
+      "max_degree": 5.0,
+      "scenarios_in_model": 60.0,
+      "qubo_total_qubits": 32952.0,
+      "qubo_aux": 27540.0
+    },
+    {
+      "microgrids": 6.0,
+      "design_space": 46656.0,
+      "exhaustive_evals": 16796160.0,
+      "exhaustive_seconds": 144.51493949890138,
+      "per_eval_s": 8.604046371248034e-06,
+      "model_vars": 2538.0,
+      "model_terms": 17736.0,
+      "max_degree": 5.0,
+      "scenarios_in_model": 60.0,
+      "qubo_total_qubits": 56178.0,
+      "qubo_aux": 48600.0
+    },
+    {
+      "microgrids": 8.0,
+      "design_space": 1679616.0,
+      "exhaustive_evals": 604661760.0,
+      "exhaustive_seconds": 5202.53782196045,
+      "per_eval_s": 8.604046371248034e-06,
+      "model_vars": 3264.0,
+      "model_terms": 21708.0,
+      "max_degree": 5.0,
+      "scenarios_in_model": 60.0,
+      "qubo_total_qubits": 64824.0,
+      "qubo_aux": 55080.0
+    },
+    {
+      "microgrids": 10.0,
+      "design_space": 60466176.0,
+      "exhaustive_evals": 21767823360.0,
+      "exhaustive_seconds": 187291.36159057618,
+      "per_eval_s": 8.604046371248034e-06,
+      "model_vars": 3990.0,
+      "model_terms": 25740.0,
+      "max_degree": 5.0,
+      "scenarios_in_model": 60.0,
+      "qubo_total_qubits": 88050.0,
+      "qubo_aux": 76140.0
+    },
+    {
+      "microgrids": 12.0,
+      "design_space": 2176782336.0,
+      "exhaustive_evals": 783641640960.0,
+      "exhaustive_seconds": 6742489.017260742,
+      "per_eval_s": 8.604046371248034e-06,
+      "model_vars": 4716.0,
+      "model_terms": 29772.0,
+      "max_degree": 5.0,
+      "scenarios_in_model": 60.0,
+      "qubo_total_qubits": 111276.0,
+      "qubo_aux": 97200.0
+    }
+  ],
+  "pwl_cubic_error": {
+    "n_breaks": 3.0,
+    "mean_rel_err_pct": 0.06527216376900749,
+    "max_rel_err_pct": 0.3073329014730941,
+    "mean_abs_err_usd_per_h": 0.002077707380181438,
+    "native_cubic_err_pct": 0.0
+  },
+  "note": "Portfolios grow as 6^M while the polynomial grows linearly and stays degree 5. The exponential column is the price of an exact guarantee, not of any classical approach."
+}

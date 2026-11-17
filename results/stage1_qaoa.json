@@ -1,0 +1,38 @@
+{
+  "simulator": "qiskit-aer, local, free, no credits",
+  "bruteforce_state": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "bruteforce_energy": 4.0,
+  "qaoa_bits": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "qaoa_energy": 4.0,
+  "qaoa_expected_energy": 6.39129792769069,
+  "optimal_bits": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "optimal_energy": 4.0,
+  "matches_optimal": true,
+  "n_qubits": 4,
+  "p_layers": 2,
+  "circuit_depth": 9,
+  "two_qubit_gates": 6,
+  "gate_counts": {
+    "rz": 8,
+    "rx": 8,
+    "rzz": 6,
+    "h": 4
+  },
+  "shots": 2048,
+  "top_bitstring_shots": 1722
+}

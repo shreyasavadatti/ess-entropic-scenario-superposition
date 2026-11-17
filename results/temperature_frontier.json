@@ -1,0 +1,184 @@
+{
+  "critical_voll_usd_per_mwh": 1500.0,
+  "n_designs_enumerated": 1296,
+  "n_scenarios": 360,
+  "exhaustive_cache_seconds": 12.548724889755249,
+  "note": "Critical lost load is priced at a fixed physical VOLL. The free-energy temperature T is the only quantity that varies across these rows.",
+  "rows": [
+    {
+      "temperature": 0.0,
+      "upgrade_cost_usd": 0.0,
+      "max_unserved_frac_pct": 15.661331121840643,
+      "exp_crit_bus_hours": 10.755333333333335,
+      "exp_fuel_cost_per_h": 13.161987972900974,
+      "design": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "temperature": 2.0,
+      "upgrade_cost_usd": 0.0,
+      "max_unserved_frac_pct": 15.661331121840643,
+      "exp_crit_bus_hours": 10.755333333333335,
+      "exp_fuel_cost_per_h": 13.161987972900974,
+      "design": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "temperature": 4.0,
+      "upgrade_cost_usd": 0.0,
+      "max_unserved_frac_pct": 15.661331121840643,
+      "exp_crit_bus_hours": 10.755333333333335,
+      "exp_fuel_cost_per_h": 13.161987972900974,
+      "design": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "temperature": 6.0,
+      "upgrade_cost_usd": 45000.0,
+      "max_unserved_frac_pct": 9.381927586872335,
+      "exp_crit_bus_hours": 2.5793333333333335,
+      "exp_fuel_cost_per_h": 13.362391445058847,
+      "design": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "temperature": 8.0,
+      "upgrade_cost_usd": 45000.0,
+      "max_unserved_frac_pct": 9.381927586872335,
+      "exp_crit_bus_hours": 2.5793333333333335,
+      "exp_fuel_cost_per_h": 13.362391445058847,
+      "design": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "temperature": 12.0,
+      "upgrade_cost_usd": 90000.0,
+      "max_unserved_frac_pct": 5.573345750615702,
+      "exp_crit_bus_hours": 1.314,
+      "exp_fuel_cost_per_h": 13.3160897723294,
+      "design": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "temperature": 20.0,
+      "upgrade_cost_usd": 90000.0,
+      "max_unserved_frac_pct": 5.573345750615702,
+      "exp_crit_bus_hours": 1.314,
+      "exp_fuel_cost_per_h": 13.3160897723294,
+      "design": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    }
+  ]
+}

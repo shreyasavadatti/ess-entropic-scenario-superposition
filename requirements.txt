@@ -1,0 +1,8 @@
+# Everything needed to run scripts/. The notebook installs its own stack in Section 0.
+numpy>=1.24,<2.5
+scipy>=1.10
+matplotlib>=3.7
+qiskit>=1.0
+qiskit-aer>=0.14
+pandapower>=2.14     # ess/ac_validate.py only
+# eqc-models          # Dirac-3 submission only; needs a QCi token, see CLAIMS.md N1

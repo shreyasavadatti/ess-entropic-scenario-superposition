@@ -1,0 +1,17 @@
+{
+  "temperature": 12.0,
+  "n_vars": 10812,
+  "n_terms": 82464,
+  "max_degree": 5,
+  "degree_histogram": {
+    "1": 10812,
+    "2": 62292,
+    "3": 8640,
+    "5": 720
+  },
+  "dirac3_continuous_vars": 10812,
+  "dirac3_aux_vars": 0,
+  "qubo_total_qubits": 285132,
+  "qubo_logical_qubits": 32412,
+  "qubo_reduction_aux_qubits": 252720
+}
